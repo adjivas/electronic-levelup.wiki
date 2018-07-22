@@ -4,10 +4,9 @@
 * D17 P0_13 I2C2-SCL
 * D18 P0_12 I2C2-SDA
 
-### Note de service
-Essai portant sur i2c{0..2}.
-- Même sans *i2c0_pins_default*, le */dev/i2c-0* existe toujours.
-
+### Essai portant sur i2c{0..2}.
+- L'ensemble *i2c0_pins_default* est effacé.
+- Les champs *pinctrl-names*, *pinctrl-0* sont effacés.
 ```dts
 i2c@44e0b000 {
 	compatible = "ti,omap4-i2c";
@@ -17,8 +16,6 @@ i2c@44e0b000 {
 	reg = <0x44e0b000 0x1000>;
 	interrupts = <0x46>;
 	status = "okay";
-	pinctrl-names = "default";
-	pinctrl-0 = <0x2b>;
 };
 
 i2c@4802a000 {
