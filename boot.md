@@ -30,3 +30,4 @@ i2c@4819c000 {
 * [Device Tree for Dummies](https://events.static.linuxfound.org/sites/events/files/slides/petazzoni-device-tree-dummies.pdf)
 * [AM335x § Configure kernel](https://www.olimex.com/wiki/AM335x#Make_new_file_system#Configure_kernel)
 * [dmesg/i2c](https://elinux.org/EBC_I2C)
+* [Linux Device tree](http://wiki.dreamrunner.org/public_html/Embedded-System/Linux-Device-Tree.html)
