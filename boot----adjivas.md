@@ -7,6 +7,8 @@
 ### Essai portant sur i2c{0..2}.
 - L'ensemble *i2c0_pins_default* est effacé.
 - Les champs *pinctrl-names*, *pinctrl-0* sont effacés.
+- Les champs commentés *#size-cells*, *#address-cells* sont effacés.
+- Les champs *reg*, *interrupts* et (*status*?) sont obligatoires
 ```dts
 i2c@44e0b000 {
 	compatible = "ti,omap4-i2c";
