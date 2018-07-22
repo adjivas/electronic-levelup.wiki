@@ -18,14 +18,6 @@ i2c@44e0b000 {
 	status = "okay";
 };
 
-i2c@4802a000 {
-	compatible = "ti,omap4-i2c";
-	ti,hwmods = "i2c2";
-	reg = <0x4802a000 0x1000>;
-	interrupts = <0x47>;
-	status = "disabled";
-};
-
 i2c@4819c000 {
 	compatible = "ti,omap4-i2c";
 	ti,hwmods = "i2c3";
